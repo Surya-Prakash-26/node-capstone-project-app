@@ -1,0 +1,15 @@
+{
+  "name": "node-capstone-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for DevOps Capstone Project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Surya Prakash",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
